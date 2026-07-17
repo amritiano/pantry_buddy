@@ -1,0 +1,13 @@
+# Environment / secrets - NEVER commit these
+.env
+.env.local
+.dev.vars
+wrangler.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
